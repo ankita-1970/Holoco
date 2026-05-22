@@ -2,13 +2,13 @@
 
 HOLOCO : what if you could just speak a city name and instantly see its weather come alive on a map? That curiosity turned into this project.
 
-It's a weather exploration platform where you can search or speak any location on Earth, watch the map fly to it and see the current weather displayed through live animations — rain drops falling, lightning flashing, snow drifting, while the app reads the forecast out loud to you.
+It's a weather exploration platform where you can search or speak any location on Earth, watch the map fly to it and see the current weather displayed through live animations like rain drops falling, lightning flashing, snow drifting, while the app reads the forecast out loud to you.
 
 ## Maps
 HOLOCO gives you three ways to explore the world:
-**Streets** — a clean dark-themed street map showing cities, roads and borders
-**Satellite** — real aerial imagery of Earth, every building and coastline visible
-**Terrain** — topographic view showing elevation, mountains, forests and landscape
+**Streets** : a clean dark-themed street map showing cities, roads and borders
+**Satellite** : real aerial imagery of Earth, every building and coastline visible
+**Terrain** : topographic view showing elevation, mountains, forests and landscape
 
 
 ## Live Demo
