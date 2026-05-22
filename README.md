@@ -1,4 +1,4 @@
-# HOLOCO — Immersive Weather Explorer
+# HOLOCO — Interactive Weather Explorer
 
 HOLOCO : what if you could just speak a city name and instantly see its weather come alive on a map? That curiosity turned into this project.
 
