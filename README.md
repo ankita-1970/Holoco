@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HOLOCO — Immersive Weather Explorer
 
-## Getting Started
+HOLOCO : what if you could just speak a city name and instantly see its weather come alive on a map? That curiosity turned into this project.
 
-First, run the development server:
+It's a weather exploration platform where you can search or speak any location on Earth, watch the map fly to it and see the current weather displayed through live animations — rain drops falling, lightning flashing, snow drifting, while the app reads the forecast out loud to you.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Maps
+HOLOCO gives you three ways to explore the world:
+**Streets** — a clean dark-themed street map showing cities, roads and borders
+**Satellite** — real aerial imagery of Earth, every building and coastline visible
+**Terrain** — topographic view showing elevation, mountains, forests and landscape
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Live Demo
+[holoco-beta.vercel.app] (https://holoco-beta.vercel.app)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What it does
+- Search any city by typing or speaking into the mic
+- The map flies to your location in 3D
+- Real-time weather loads instantly with condition-based animations
+- Hourly and 7-day forecasts
+- Click the speaker to hear the forecast read aloud
+- Switch between Streets, Satellite and Terrain map views
+- Detect your current location with one tap
 
-## Learn More
+## Tech Stack
+- **Frontend** : Next.js 14, TypeScript, Tailwind CSS, Framer Motion
+- **Map** : MapLibre GL JS + MapTiler
+- **Weather** : Open-Meteo API (free, no key needed)
+- **Search** : Photon Geocoding API
+- **Voice** : Web Speech API + Speech Synthesis API
+- **Deployed on** : Vercel
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## About
+Built by Ankita Pal, B.Tech CSE student at VIT Bhopal.
+This project was built to explore the intersection of maps, weather data and voice interfaces. To see how far a browser based app can go without needing a backend.
